@@ -1,2 +1,1 @@
-github file making
-This file used for practicing the Tutorial of the github
+file 1 in this repo
