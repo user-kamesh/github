@@ -1,1 +1,33 @@
+<!DOCTYPE html>
+<head></head>
+<body>
+<div>
+<input placeholder="Enter First Number" id="one"><br>
+<input placeholder="Enter Second Number" id="two"><br>
+<button>Calculate</button><br>
+<p id="result"></p>
 
+</div>
+<style>
+    div{
+        text-align: center;
+        margin-top: 100px;
+        padding: 20px;
+    }
+    input{
+        padding: 10px;
+        margin: 5px;
+    }
+</style>
+
+
+    <script>
+        function calculate() {
+        let firstNumber = Number(document.getElementById("one"));
+        let SecondNumber = Number(document.getElementById("two"));
+
+        let result = firstNumber + SecondNumber;
+        document.getElementById("result").textContent = result;
+        }
+    </script>
+</body>
