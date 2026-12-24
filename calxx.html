@@ -4,7 +4,7 @@
 <div>
 <input placeholder="Enter First Number" id="one"><br>
 <input placeholder="Enter Second Number" id="two"><br>
-<button>Calculate</button><br>
+<button onclick="calculate()">Calculate</button><br>
 <p id="result"></p>
 
 </div>
@@ -23,10 +23,10 @@
 
     <script>
         function calculate() {
-        let firstNumber = Number(document.getElementById("one"));
-        let SecondNumber = Number(document.getElementById("two"));
+        let firstNumber = document.getElementById("one");
+        let SecondNumber =document.getElementById("two");
 
-        let result = firstNumber + SecondNumber;
+        let result = Number(firstNumber.value) + Number(SecondNumber.value);
         document.getElementById("result").textContent = result;
         }
     </script>
