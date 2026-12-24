@@ -22,12 +22,27 @@
 
 
     <script>
+
         function calculate() {
         let firstNumber = document.getElementById("one");
         let SecondNumber =document.getElementById("two");
 
-        let result = Number(firstNumber.value) + Number(SecondNumber.value);
+        let fn=Number(firstNumber.value)
+        let sn= Number(SecondNumber.value)
+
+        let result = fn + sn;
+
         document.getElementById("result").textContent = result;
-        }
+        
+        //console.log(result.value)
+        console.log(firstNumber.value)
+        console.log(SecondNumber.value)
+        console.log(fn)
+        console.log(result)
+        let rr =document.getElementById("result");
+        console.log(rr.textContent)
+    
+
+    }
     </script>
 </body>
